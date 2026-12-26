@@ -19,6 +19,13 @@
 | [langchain-migration-helper](https://github.com/SKN35shimsungwook/langchain-migration-helper) | 구버전 LangChain 코드를 최신 버전으로 바꾸는 팀 챗봇 (저는 결과 화면과 성능 평가 담당) | 변환 통과율 0% → 57%, 실행 기준 87% |
 | [SKN35-4th-4Team](https://github.com/SKN35shimsungwook/SKN35-4th-4Team) | 위 챗봇을 Django·AWS로 옮긴 팀 프로젝트 (저는 화면과 발표 담당) | |
 
+## 🚧 지금 만들고 있는 것
+
+**[buildwise-admin](https://github.com/SKN35shimsungwook/buildwise-admin)**: SK네트웍스 Family AI 캠프 최종 팀 프로젝트 BUILDWISE에서 제가 맡은 기업 관리 화면(React·FastAPI)입니다.
+
+- 고객 상담·이슈·주문·재고를 한곳에서 보고, AI 에이전트가 낸 제안은 사람이 승인해야 반영되게 만들었습니다.
+- 최근에는 판매 통계와 판매 분석 화면을 다시 짜고, 팀 점검에서 올라온 화면 이슈를 고쳤습니다.
+
 ## 🛠 다루는 기술
 
 | 분류 | 기술 |
